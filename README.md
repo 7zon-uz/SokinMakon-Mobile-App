@@ -208,7 +208,19 @@ Qoidalarni buzgan e’lonlar rad etiladi yoki o‘chiriladi, takroriy buzilishda
 
 ## 📞 Aloqa va yordam
 
-Savol, taklif yoki muammo bo‘lsa — ilova ichidagi **Profil → Aloqa** bo‘limi orqali yozing yoki shu repozitoriyada [Issue](https://github.com/7zon-uz/SokinMakon-Mobile-App/issues) oching.
+Savol, taklif yoki muammo bo‘lsa — biz bilan bog‘laning:
+
+| Kanal | Manzil |
+|---|---|
+| ✈️ **Telegram** | [**@muzaffarovv701**](https://t.me/muzaffarovv701) — tezkor murojaat |
+| 📱 **Ilova ichida** | **Profil → Aloqa** bo‘limi |
+| 🐞 **GitHub** | [Issue ochish](https://github.com/7zon-uz/SokinMakon-Mobile-App/issues) — xato yoki taklif |
+
+<div align="center">
+
+[![Telegram orqali yozish](https://img.shields.io/badge/Telegram-@muzaffarovv701-26A5E4?style=for-the-badge&logo=telegram&logoColor=white)](https://t.me/muzaffarovv701)
+
+</div>
 
 ---
 
